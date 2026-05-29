@@ -33,3 +33,4 @@ Led communication/personality development initiatives<br/>
 [![](https://komarev.com/ghpvc/?username=SilVERs-MiND&icon=2&color=3)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![LeetCode Stats](https://www.readmecodegen.com/api/leetcode-stats/aatin_exe?theme=dark&font=%27Open+Sans%27%2C+Arial%2C+Helvetica%2C+sans-serif&template=minimal)
